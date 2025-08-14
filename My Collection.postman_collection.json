@@ -1,0 +1,147 @@
+{
+	"info": {
+		"_postman_id": "f8982bf4-c64f-499d-ad6a-444c9e27360a",
+		"name": "My Collection",
+		"description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "47507106",
+		"_collection_link": "https://dzulha-2538653.postman.co/workspace/Pablo-Ezeta's-Workspace~630f2772-1942-41fd-85dd-b71078c5e0a9/collection/47507106-f8982bf4-c64f-499d-ad6a-444c9e27360a?action=share&source=collection_link&creator=47507106"
+	},
+	"item": [
+		{
+			"name": "Star Wars API",
+			"item": [
+				{
+					"name": "/people",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://127.0.0.1:5000/people"
+					},
+					"response": []
+				},
+				{
+					"name": "/planets",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://127.0.0.1:5000/planets"
+					},
+					"response": []
+				},
+				{
+					"name": "/users",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://127.0.0.1:5000/users"
+					},
+					"response": []
+				},
+				{
+					"name": "favorites",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "X-User-Id",
+								"value": "1",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://127.0.0.1:5000/users/favorites?X-User-Id=1",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"users",
+								"favorites"
+							],
+							"query": [
+								{
+									"key": "X-User-Id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://127.0.0.1:5000/favorite/planet/1",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": "http://127.0.0.1:5000/favorite/planet/1"
+					},
+					"response": []
+				},
+				{
+					"name": "http://127.0.0.1:5000/favorite/planet/1",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "http://127.0.0.1:5000/favorite/planet/1"
+					},
+					"response": []
+				},
+				{
+					"name": "http://127.0.0.1:5000/favorite/people/1",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "http://127.0.0.1:5000/favorite/people/1"
+					},
+					"response": []
+				},
+				{
+					"name": "starwars API",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "/people/1",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://127.0.0.1:5000/people/1"
+					},
+					"response": []
+				},
+				{
+					"name": "planets/1",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://127.0.0.1:5000/planets/1"
+					},
+					"response": []
+				},
+				{
+					"name": "http://127.0.0.1:5000/favorite/people/1",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "X-User-Id",
+								"value": "1",
+								"type": "text"
+							}
+						],
+						"url": "http://127.0.0.1:5000/favorite/people/1"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
